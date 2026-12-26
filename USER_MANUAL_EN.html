@@ -255,7 +255,7 @@
 
 <h3>What OffGallery can do</h3>
 <ul>
-  <li>Analyse <strong>25+ RAW formats</strong> (Canon CR2/CR3, Nikon NEF, Sony ARW, Fuji RAF and more) and standard formats (JPG, PNG, TIFF, WEBP, HEIC)</li>
+  <li>Analyse <strong>19 RAW formats</strong> (Canon CR2/CR3, Nikon NEF, Sony ARW, Fuji RAF and more) and standard formats (JPG, PNG, TIFF, WEBP, HEIC)</li>
   <li>Generate <strong>SigLIP semantic embeddings</strong> (1152 dimensions) for multilingual natural language search</li>
   <li>Compute <strong>DINOv2 embeddings</strong> (768 dimensions) for visual similarity search</li>
   <li>Automatically classify flora and fauna with <strong>BioCLIP2</strong> (~450,000 species, 7 taxonomic levels)</li>
@@ -270,14 +270,14 @@
   <span class="icon">🔒</span>
   <div class="body">
     <strong>Privacy guaranteed</strong>
-    <p>No data, image or metadata ever leaves your computer. All AI models run locally. An internet connection is required only on first launch to download the models (~6.7 GB).</p>
+    <p>Your photos never leave your computer: all AI models run locally. Internet is needed on first launch to download the models (~10 GB), at startup to check for a new version (can be turned off in Settings), and only for some optional plugins: Weather and NaturArea send the shot’s position, BioNomen can look up a species name online, GeoNames and GeoSpecies download their data.</p>
   </div>
 </div>
 
 <!-- ===== FIRST LAUNCH ===== -->
 <h1 id="first-launch"><span class="section-number">2</span>First Launch</h1>
 
-<p><strong>Windows</strong>: after running <code>OffGallerySetup.exe</code>, launch OffGallery using the shortcut created on the Desktop. <strong>Linux/macOS</strong>: use the corresponding launcher (see <code>installer/INSTALL_GUIDE_EN.md</code>). On <strong>first launch</strong>, the application automatically downloads the AI models (~6.7 GB total). A progress panel shows the download status. This happens only once.</p>
+<p><strong>Windows</strong>: after running <code>OffGallerySetup.exe</code>, launch OffGallery using the shortcut created on the Desktop. <strong>Linux/macOS</strong>: use the corresponding launcher (see <code>installer/INSTALL_GUIDE_EN.md</code>). On <strong>first launch</strong>, the application automatically downloads the AI models (~10 GB total). A progress panel shows the download status. This happens only once.</p>
 
 <ol class="steps">
   <li><p><strong>Windows</strong>: double-click the <strong>OffGallery</strong> shortcut on the Desktop, created by <code>OffGallerySetup.exe</code>. <strong>Linux/macOS</strong>: use the launcher script in the <code>installer/</code> folder.</p></li>
@@ -968,7 +968,7 @@ Destination (e.g. E:\Backup):
 <table>
   <thead><tr><th>Setting</th><th>Description</th></tr></thead>
   <tbody>
-    <tr><td><strong>UI language</strong></td><td>Language of menus and buttons (IT/EN/FR/DE/ES/PT)</td></tr>
+    <tr><td><strong>UI language</strong></td><td>Language of menus and buttons (English or Italian)</td></tr>
     <tr><td><strong>LLM output language</strong></td><td>Language in which the LLM model generates tags and descriptions (independent of the UI)</td></tr>
   </tbody>
 </table>
@@ -1216,13 +1216,13 @@ Destination (e.g. E:\Backup):
     <p>Plugins are installed differently depending on your operating system:</p>
     <ul>
       <li><strong>Windows and Linux:</strong> open OffGallery's <strong>graphical installer</strong> and use the <strong>«Plugins»</strong> section. Each plugin has an <em>Install</em> button that downloads and extracts it automatically.</li>
-      <li><strong>macOS:</strong> download the desired plugin's zip from its card on <strong><a href="https://offgallery.app/#beta">offgallery.app</a></strong> («Download» button), then follow the manual procedure below.</li>
+      <li><strong>macOS:</strong> the plugins are already included in the OffGallery folder downloaded by the install command and show up by themselves in the Plugins tab. The zip from the <strong><a href="https://offgallery.app/features.html#plugin">plugins page</a></strong> is only needed to update one by hand, with the procedure below.</li>
     </ul>
     <p style="margin-top:8px; font-size:0.9em;">The zips contain only the plugin code. On first use, each plugin that needs data (maps, species databases, etc.) downloads it from its own configuration.</p>
   </div>
 </div>
 
-<h3>Manual install from zip (macOS)</h3>
+<h3>Manual update from zip</h3>
 
 <ol>
   <li>Extract the zip contents into the <code>plugins/</code> folder of your OffGallery installation.</li>
@@ -1548,7 +1548,7 @@ Destination (e.g. E:\Backup):
 <p>OffGallery manages three independent language levels:</p>
 
 <ol>
-  <li><strong>UI language</strong>: buttons, menus, labels (6 languages: IT, EN, FR, DE, ES, PT)</li>
+  <li><strong>UI language</strong>: buttons, menus, labels (English or Italian)</li>
   <li><strong>LLM output language</strong>: language in which the model generates tags and descriptions (separately configurable)</li>
   <li><strong>Query language</strong>: search queries are automatically translated offline via Argostranslate — you can search in English even if tags are in Italian</li>
 </ol>
@@ -1784,7 +1784,7 @@ conda env remove -n OffGallery</code></pre>
 <ol>
   <li>Uninstall Miniconda from <strong>Control Panel → Programs</strong>.</li>
   <li>Download the new <code>OffGallerySetup.exe</code> from the website.</li>
-  <li>Run it: it will install Miniconda, create the <code>OffGallery</code> environment and download all AI models (~8 GB).</li>
+  <li>Run it: it will install Miniconda, create the <code>OffGallery</code> environment and download all AI models (~10 GB).</li>
 </ol>
 
 <h2>Linux — reinstall</h2>
@@ -1810,7 +1810,7 @@ conda env remove -n OffGallery</code></pre>
   <span class="icon">ℹ️</span>
   <div class="body">
     <strong>AI Models</strong>
-    <p>If you kept the <code>Models/</code> folder from the old installation, copy it into the new app folder and point to it in <strong>Config → Models directory</strong> to avoid re-downloading ~8 GB.</p>
+    <p>If you kept the <code>Models/</code> folder from the old installation, copy it into the new app folder and point to it in <strong>Config → Models directory</strong> to avoid re-downloading ~10 GB.</p>
   </div>
 </div>
 
